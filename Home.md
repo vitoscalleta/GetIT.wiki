@@ -1,1 +1,1 @@
-Welcome to the GetIT wiki! !
+Welcome to the GetIT wiki!!
